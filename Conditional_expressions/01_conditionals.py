@@ -1,6 +1,6 @@
 name=input("Enter your name :")
-a=int(input("Eneter your age:"))
-# If else statement 
+a=int(input("Enter your age:"))
+# If else statement     
 if(a>=18):
     print(f"Hello {name} and Your age is {a} you are eligible to vote") #consent age 
     print("Good for you")

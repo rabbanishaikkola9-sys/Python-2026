@@ -22,3 +22,4 @@ else:
     print(f"Your name is {name} and Your age is {a} you are not  eligible to vote")
     # end of if statement no :2
 print("End of the program!!")
+# Last else is executed only if all the conditions inside elifs fail.
