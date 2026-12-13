@@ -17,7 +17,6 @@ for i in range(1,11):
 
 '''
 Output:
-
 5 X 10 = 50
 5 X 9 = 45
 5 X 8 = 40
